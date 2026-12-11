@@ -58,7 +58,7 @@ Before this strand, I thought programming would be boring and difficult, but now
 ### Topic 2: Control Structures
 - **What I learned:** I learned that nested loops and switch cases were pretty useful and good alternatives to if-else.
 - **What was hard, and what helped:** **PE Workout Counter** was difficult because I was not that familiar with nesting a for loop inside a for loop, and I couldn't understand how it worked to create a specific output. What I did to understand it was look at it over and over again and explain to myself how the logic worked until I understood it.
-- **My best program here:** [02-Control-Structures/PE Workout Counter](02-Control-Structures)
+- **My best program here:** [02-Control-Structures/PE-Workout-Counter](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned more about arrays and that there were other methods than the public static void main and how convenient they were in making your code look more organized.
