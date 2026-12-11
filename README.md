@@ -41,10 +41,10 @@ Hi! I'm **Ayumi**, and I'm currently a Pre-Computer Studies student at Ateneo de
 Before this strand, I thought programming would be boring and difficult, but now it is somewhat fun (?), depending on the type of project I need to build.
 
 ### The Program I'm Proudest of:
-05-Inheritance/School Coop Item (Inheritance)
+[05-Inheritance/School Coop Item (Inheritance)]
 
 ### The Program That Almost Made me Give up:
-05-Inheritance/School Coop Item (Inheritance)
+[05-Inheritance/School Coop Item (Inheritance)]
 
 ---
 
